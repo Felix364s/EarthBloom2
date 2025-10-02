@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>BloomWatch NDVI</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-draw/dist/leaflet.draw.css"/>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="stats">
+    <h2>Estadísticas NDVI <span class="badge">DEMO</span></h2>
+    <p class="note">Estas estadísticas están simuladas para la demo. El mapa NDVI sí es real.</p>
+    <div class="stat">Promedio: <span id="avg">-</span></div>
+    <div class="stat">Mínimo: <span id="min">-</span></div>
+    <div class="stat">Máximo: <span id="max">-</span></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-draw/dist/leaflet.draw.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
